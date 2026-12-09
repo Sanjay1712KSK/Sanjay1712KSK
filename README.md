@@ -79,9 +79,9 @@ I also run **[Ayan Crafts](https://github.com/Ayan-Crafts)**, a small studio nam
 I write on Medium when I finish something and want to explain why it was harder than it looked.
 
 <!-- BLOG-POST-LIST:START -->
-- [I Wanted to Upscale My Old Videos. So I Built One Under Ayan Crafts.](https://medium.com/developersglobal/i-wanted-to-upscale-my-old-videos-so-i-built-one-under-ayan-crafts-59e1cb8a089a)
-- [The Discipline of Software Craftsmanship: Introducing Ayan Crafts](https://medium.com/developersglobal/the-discipline-of-software-craftsmanship-introducing-ayan-crafts-54b4729e9411)
-- [DejOS 1.0 — A Remastered Linux System for Retail Environments](https://medium.com/developersglobal/dejos-1-0-a-remastered-linux-system-for-retail-environments-e76fd928df2e)
+- [I Wanted to Upscale My Old Videos. So I Built One Under Ayan Crafts..](https://blog.developersglobal.got-a.page/i-wanted-to-upscale-my-old-videos-so-i-built-one-under-ayan-crafts-59e1cb8a089a?source=rss-6a254bf21c0e------2)
+- [The Discipline of Software Craftsmanship: Introducing Ayan Crafts](https://blog.developersglobal.got-a.page/the-discipline-of-software-craftsmanship-introducing-ayan-crafts-54b4729e9411?source=rss-6a254bf21c0e------2)
+- [DejOS 1.0 — A Remastered Linux System for Retail Environments](https://blog.developersglobal.got-a.page/dejos-1-0-a-remastered-linux-system-for-retail-environments-e76fd928df2e?source=rss-6a254bf21c0e------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Activity
