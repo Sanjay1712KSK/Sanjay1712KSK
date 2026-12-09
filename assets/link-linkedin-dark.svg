@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 34" width="118" height="34">
+<style>
+.sans{font-family:Geist,Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.serif{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400}
+.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.in{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.dot{animation:dp 2s ease-in-out infinite}@keyframes dp{50%{opacity:.35}}
+</style>
+<rect x=".5" y=".5" width="117" height="33" rx="17" fill="#16171b" stroke="#26272c"/>
+<rect x="16" y="9" width="16" height="16" rx="3" fill="#f1efe9"/><text class="sans" x="18.6" y="22" font-size="11" font-weight="700" fill="#16171b">in</text>
+<text class="sans" x="40" y="21.5" font-size="13" font-weight="500" fill="#f1efe9">LinkedIn</text>
+</svg>

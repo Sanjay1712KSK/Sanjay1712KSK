@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250">
+<style>
+.sans{font-family:Geist,Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.serif{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400}
+.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.in{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.dot{animation:dp 2s ease-in-out infinite}@keyframes dp{50%{opacity:.35}}
+</style>
+<rect x=".5" y=".5" width="519" height="249" rx="14" fill="#16171b" stroke="#26272c"/>
+<line x1="28" y1="34" x2="46" y2="34" stroke="#8ea7ff" stroke-width="1.5"/>
+<text class="mono" x="54" y="38" font-size="10.5" letter-spacing=".8" fill="#8ea7ff">INSURTECH · FULL STACK</text>
+<text class="sans" x="27" y="72" font-size="23" font-weight="600" letter-spacing="-.6" fill="#f1efe9">GigShield</text>
+<text class="sans in" x="28" y="104" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.15s">Parametric insurance for gig</text><text class="sans in" x="28" y="123" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.23s">workers. When weather or traffic</text><text class="sans in" x="28" y="142" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.31s">cuts a week's income, it</text><text class="sans in" x="28" y="161" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.39s">detects it, checks for fraud</text><text class="sans in" x="28" y="180" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.47s">and pays out automatically.</text>
+<rect x="28" y="202" width="65" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="60" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">Flutter</text><rect x="98.80000000000001" y="202" width="65" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="131" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">FastAPI</text><rect x="169.60000000000002" y="202" width="65" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="202" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">ML risk</text>
+<rect x="340" y="24" width="158" height="202" rx="10" fill="#121316" stroke="#26272c"/>
+<line x1="368" y1="54" x2="368" y2="198" stroke="#26272c" stroke-width="2"/>
+<line x1="368" y1="54" x2="368" y2="198" stroke="#8ea7ff" stroke-width="2" stroke-dasharray="144" stroke-dashoffset="144"><animate attributeName="stroke-dashoffset" values="144;0;0" keyTimes="0;.7;1" dur="4.2s" repeatCount="indefinite"/></line>
+<circle cx="368" cy="54" r="6" fill="#16171b" stroke="#8ea7ff" stroke-width="1.5"/><text class="sans" x="384" y="58" font-size="12" fill="#f1efe9">rain / AQI</text><circle cx="368" cy="90" r="6" fill="#16171b" stroke="#8ea7ff" stroke-width="1.5"/><text class="sans" x="384" y="94" font-size="12" fill="#f1efe9">risk score</text><circle cx="368" cy="126" r="6" fill="#16171b" stroke="#8ea7ff" stroke-width="1.5"/><text class="sans" x="384" y="130" font-size="12" fill="#f1efe9">premium</text><circle cx="368" cy="162" r="6" fill="#16171b" stroke="#8ea7ff" stroke-width="1.5"/><text class="sans" x="384" y="166" font-size="12" fill="#f1efe9">claim</text><circle cx="368" cy="198" r="6" fill="#16171b" stroke="#8ea7ff" stroke-width="1.5"/><text class="sans" x="384" y="202" font-size="12" fill="#f1efe9">payout</text>
+<circle cx="368" r="4" fill="#e8a849"><animate attributeName="cy" values="54;198;198" keyTimes="0;.7;1" dur="4.2s" repeatCount="indefinite"/></circle>
+<text class="sans" x="478" y="202" font-size="13" font-weight="600" fill="#5cd394" text-anchor="end" opacity="0">paid<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.68;.72;1" dur="4.2s" repeatCount="indefinite"/></text>
+</svg>

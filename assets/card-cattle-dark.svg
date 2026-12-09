@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250">
+<style>
+.sans{font-family:Geist,Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.serif{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-style:italic;font-weight:400}
+.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.in{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.dot{animation:dp 2s ease-in-out infinite}@keyframes dp{50%{opacity:.35}}
+</style>
+<rect x=".5" y=".5" width="519" height="249" rx="14" fill="#16171b" stroke="#26272c"/>
+<line x1="28" y1="34" x2="46" y2="34" stroke="#8ea7ff" stroke-width="1.5"/>
+<text class="mono" x="54" y="38" font-size="10.5" letter-spacing=".8" fill="#8ea7ff">AGRITECH · VISION</text>
+<text class="sans" x="27" y="72" font-size="23" font-weight="600" letter-spacing="-.6" fill="#f1efe9">Cattle-Go</text>
+<text class="sans in" x="28" y="104" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.15s">Point a phone at a cow and get</text><text class="sans in" x="28" y="123" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.23s">its Indian breed. Comes with a</text><text class="sans in" x="28" y="142" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.31s">RAG chatbot for livestock</text><text class="sans in" x="28" y="161" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.39s">questions in English, Tamil</text><text class="sans in" x="28" y="180" font-size="13.5" fill="#b5b3ad" style="animation-delay:0.47s">and Hindi.</text>
+<rect x="28" y="202" width="65" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="60" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">Flutter</text><rect x="98.80000000000001" y="202" width="90" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="144" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">MobileNetV2</text><rect x="195.20000000000002" y="202" width="65" height="24" rx="12" fill="#16171b" stroke="#26272c"/><text class="mono" x="228" y="218" font-size="10.5" fill="#b5b3ad" text-anchor="middle">FastAPI</text>
+<rect x="340" y="24" width="158" height="202" rx="10" fill="#121316" stroke="#26272c"/>
+<g stroke="#f1efe9" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M397 90 Q385 72 395 62"/><path d="M441 90 Q453 72 443 62"/>
+  <path d="M397 92 L379 98 L395 106"/><path d="M441 92 L459 98 L443 106"/>
+  <path d="M397 88 Q419 80 441 88 L435 134 Q419 144 403 134 Z" fill="#16171b"/>
+  <ellipse cx="419" cy="130" rx="12" ry="7"/>
+  <circle cx="410" cy="106" r="1.6" fill="#f1efe9"/><circle cx="428" cy="106" r="1.6" fill="#f1efe9"/>
+</g>
+<g transform="translate(419 112)"><g><path d="M-52 -44 V-58 H-38" fill="none" stroke="#8ea7ff" stroke-width="2.2" stroke-linecap="round"/><path d="M52 -44 V-58 H38" fill="none" stroke="#8ea7ff" stroke-width="2.2" stroke-linecap="round"/><path d="M-52 44 V58 H-38" fill="none" stroke="#8ea7ff" stroke-width="2.2" stroke-linecap="round"/><path d="M52 44 V58 H38" fill="none" stroke="#8ea7ff" stroke-width="2.2" stroke-linecap="round"/>
+<animateTransform attributeName="transform" type="scale" values="1.3;1;1;1.3" keyTimes="0;.35;.85;1" dur="4s" repeatCount="indefinite"/></g></g>
+<g opacity="0"><rect x="377" y="190" width="84" height="22" rx="11" fill="#8ea7ff"/>
+<text class="mono" x="419" y="205" font-size="11" fill="#16171b" text-anchor="middle">Kangayam</text>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.38;.42;.85;.9" dur="4s" repeatCount="indefinite"/></g>
+</svg>

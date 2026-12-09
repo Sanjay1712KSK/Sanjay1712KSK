@@ -1,163 +1,91 @@
-<!-- ANIMATED HEADER BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f2942,100:00e5ff&height=210&section=header&text=Sanjay%20Kumar%20S&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Control%20Systems%20%E2%80%A2%20GPU%20Acceleration%20%E2%80%A2%20Full-Stack%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-</div>
+<a href="https://sanjay1712ksk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sanjay Kumar S. I build AI software that feels finished."></picture></a>
 
-<!-- ANIMATED TYPING TERMINAL -->
-<div align="center">
-  <a href="https://sanjay1712ksk.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=false&width=780&height=45&lines=Building+GPS-Denied+Autonomous+Drone+Controllers+%F0%9F%9B%B8;Engineering+CUDA+%26+NVENC+AI+Video+Pipelines+at+Ayan+Crafts+%E2%9A%A1;Developing+Local+LLMs%2C+Computer+Vision+%26+Flutter+Apps+%F0%9F%9A%80;4th-Year+CS+Undergrad+%7C+Open-Source+Contributor+(Cosys-AirSim)+%F0%9F%8C%8D" alt="Typing SVG" />
-  </a>
-</div>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" alt="What I'm working on right now"></picture>
+</p>
 
-<!-- SOCIAL & ECOSYSTEM BADGES -->
-<div align="center">
-  <a href="https://sanjay1712ksk.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/sanjaykumarksk/">
-    <img src="https://img.shields.io/badge/LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@sanjayksk1712">
-    <img src="https://img.shields.io/badge/Medium-090D16?style=for-the-badge&logo=medium&logoColor=00E5FF" alt="Medium" />
-  </a>
-  <a href="https://github.com/Ayan-Crafts">
-    <img src="https://img.shields.io/badge/Ayan_Crafts_Org-090D16?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Ayan Crafts" />
-  </a>
-  <a href="https://open.spotify.com/user/31mumbl7iuh2tehksehc23ns7qoq">
-    <img src="https://img.shields.io/badge/Spotify-090D16?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Spotify" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://sanjay1712ksk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="34" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/sanjaykumarksk/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://medium.com/@sanjayksk1712"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="34" alt="Medium"></picture></a>
+  <a href="https://github.com/Ayan-Crafts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-ayan-dark.svg"><img src="assets/link-ayan-light.svg" height="34" alt="Ayan Crafts on GitHub"></picture></a>
+  <a href="https://gitlab.com/Sanjay1712KSK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-gitlab-dark.svg"><img src="assets/link-gitlab-light.svg" height="34" alt="GitLab"></picture></a>
+</p>
 
-<br/>
+<br>
 
-<!-- ABOUT ME SECTION -->
-### ⚡ About Me
-I design and build **simulation-driven intelligent systems**, **GPU-accelerated media tools**, and **scalable full-stack AI applications** from system architecture to live deployment.
+I'm Sanjay, a computer science engineer specialising in AI and ML at SRMIST. I like the part of machine learning that happens after the notebook: getting a model onto a GPU, into an app, and in front of someone who isn't me.
 
-- 🛸 **Autonomous Systems & RL:** Researching GPS-denied drone stabilization and learning-based autonomy using **Cosys-AirSim** and physics-driven simulation.
-- 🎬 **Lead Developer @ [Ayan Crafts](https://github.com/Ayan-Crafts):** Building local, high-performance system software powered by **CUDA FP16, NVENC, Real-ESRGAN, and RIFE**.
-- 🧠 **Applied AI & Edge Systems:** Shipping local LLM/RAG orchestrators, real-time Computer Vision pipelines, and cross-platform **Flutter + FastAPI** products.
-- ✍️ **Technical Writer:** Sharing deep dives on building software from scratch on [Medium](https://medium.com/@sanjayksk1712).
-- 🎯 *“Kuri Vecha Era Vizhanum!” — Thalaivar 🦅*
+Most of what I build sits in three areas. **Computer vision**, from breed classification to face recognition and ball tracking. **Local LLMs**, running offline on Linux with RAG over your own files. **GPU video processing** with CUDA, NVENC and FFmpeg. Around them I build Flutter, React and FastAPI apps, because a model nobody can use isn't finished.
 
----
+I also run **[Ayan Crafts](https://github.com/Ayan-Crafts)**, a small studio name for the software I want to ship properly, with installers, versioned releases and real docs.
 
-<!-- FEATURED FLAGSHIP PROJECTS -->
-### 🚀 Flagship Engineering & Open-Source Projects
+## Selected work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🛸 <a href="https://github.com/Sanjay1712KSK/Aero-Controllers">Aero-Controllers</a></h4>
-      <p><b>GPS-Denied Autonomous Drone Stabilization</b></p>
-      <p>Reinforcement learning & control pipeline preventing sensor-drift crashes under wind disturbances in <b>Cosys-AirSim</b>. Features <a href="https://sanjay1712ksk.github.io/Aero-Controllers/">live interactive documentation</a>.</p>
-      <code>Reinforcement Learning</code> <code>Cosys-AirSim</code> <code>Control Systems</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎬 <a href="https://github.com/Ayan-Crafts/AI-Video-Upscaler--Powered-by-Nvidia">AI Upscaler Studio (Ayan Crafts)</a></h4>
-      <p><b>NVIDIA-Accelerated Local Video Enhancement</b></p>
-      <p>Desktop studio for local AI video upscaling (<b>Real-ESRGAN</b>) and frame interpolation (<b>RIFE v4.25</b>) utilizing <b>CUDA FP16</b> and hardware <b>NVENC</b> encoding.</p>
-      <code>Python</code> <code>CUDA FP16</code> <code>NVENC</code> <code>Real-ESRGAN</code>
-    </td>
+    <td colspan="2"><a href="https://github.com/Sanjay1712KSK/Aero-Controllers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aero-dark.svg"><img src="assets/card-aero-light.svg" width="100%" alt="Aero-Controllers"></picture></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🎞️ <a href="https://github.com/Ayan-Crafts/Frame-Generator">Frame-Generator (Ayan Crafts)</a></h4>
-      <p><b>CUDA Frame Extraction & SAM 2.1 Annotation Suite</b></p>
-      <p>High-throughput FFmpeg + CUDA video frame extractor with timeline trimming, crash-safe resume recovery, and Dockerized <b>SAM 2.1</b> semi-automatic annotation.</p>
-      <code>FFmpeg</code> <code>CUDA</code> <code>SAM 2.1</code> <code>Docker</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/Sanjay1712KSK/LLLMao">LLLMao</a></h4>
-      <p><b>Lightweight Local LLM & RAG Orchestrator</b></p>
-      <p>ChatGPT-style local AI assistant enabling private, offline LLM inference and Retrieval-Augmented Generation workflows.</p>
-      <code>Python</code> <code>Local LLMs</code> <code>RAG</code>
-    </td>
+    <td width="50%"><a href="https://github.com/Ayan-Crafts/AI-Video-Upscaler--Powered-by-Nvidia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-upscaler-dark.svg"><img src="assets/card-upscaler-light.svg" width="100%" alt="AI Upscaler Studio"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Ayan-Crafts/Frame-Generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-frames-dark.svg"><img src="assets/card-frames-light.svg" width="100%" alt="Frame-Generator"></picture></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/Sanjay1712KSK/CampTech">CampTech (GigShield)</a></h4>
-      <p><b>AI-Powered Parametric Insurance Platform</b></p>
-      <p>Automated risk assessment and parametric micro-insurance platform engineered for gig-economy workers.</p>
-      <code>Flutter</code> <code>Dart</code> <code>Parametric AI</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🐄 <a href="https://github.com/Sanjay1712KSK/Cattle-Go">Cattle-Go</a></h4>
-      <p><b>AgriTech Breed Vision & Multilingual RAG</b></p>
-      <p>Real-time Indian zebu cattle breed identification powered by <b>MobileNetV2</b> paired with a multilingual veterinary advisory chatbot.</p>
-      <code>Flutter</code> <code>FastAPI</code> <code>MobileNetV2</code> <code>Computer Vision</code>
-    </td>
+    <td width="50%"><a href="https://github.com/Sanjay1712KSK/LLLMao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lllmao-dark.svg"><img src="assets/card-lllmao-light.svg" width="100%" alt="LLLMao"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Sanjay1712KSK/Cattle-Go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cattle-dark.svg"><img src="assets/card-cattle-light.svg" width="100%" alt="Cattle-Go"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Sanjay1712KSK/CampTech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gigshield-dark.svg"><img src="assets/card-gigshield-light.svg" width="100%" alt="GigShield"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Sanjay1712KSK/IoT-SMD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-door-dark.svg"><img src="assets/card-door-light.svg" width="100%" alt="Smart Door"></picture></a></td>
   </tr>
 </table>
 
 <details>
-  <summary><b>📂 More Developer Tooling & Interactive Web Apps (Click to expand)</b></summary>
-  <br/>
-  <ul>
-    <li><b><a href="https://github.com/Sanjay1712KSK">Padayappa Paarvai</a>:</b> Client-side repository structure visualizer converting JSON folder trees into searchable, filterable hierarchies.</li>
-    <li><b><a href="https://github.com/Sanjay1712KSK/Visualization-of-6-Phases-of-Compiler">6 Phases of a Compiler Visualizer</a>:</b> Interactive educational simulation of lexical, syntax, semantic analysis, and code generation.</li>
-    <li><b><a href="https://github.com/KBSanchai/Agro-Visionaries-by-Asteri-PVT">Agro-Visionaries (Contributor)</a>:</b> Responsive React/TypeScript agricultural monitoring dashboard with a conversational AI assistant.</li>
-  </ul>
+<summary><b>More projects, client work and experiments</b></summary>
+<br>
+
+| | |
+|---|---|
+| [**MedBe**](https://medbe.in/) | Website for a pharmacy, live at medbe.in. My first build for a real client. |
+| [**Drug MRP Prediction**](https://github.com/Sanjay1712KSK/Drug-MRP-Price-Prediction) | End-to-end ML project predicting medicine retail prices, from data storage to API. |
+| [**Handwriting Recognition with HMMs**](https://github.com/Sanjay1712KSK/Medical-Diagnosis-Extraction) | Learning experiment: binarise handwritten text, extract features, train a Gaussian HMM. |
+| [**Padayappa Paarvai**](https://sanjay1712ksk.github.io/Padayappa-Paarvai/) | Drop in a folder tree as JSON and explore a large codebase in the browser. |
+| [**6 Phases of a Compiler**](https://phases-beta.vercel.app/) | Interactive walkthrough from lexing to code generation. |
+| [**ParkSRM**](https://sanjay1712ksk.github.io/ParkSRM/) | Campus parking prototype that books slots around your timetable. React, Capacitor, Supabase. |
+| [**Cypher Guard**](https://github.com/Sanjay1712KSK/Cypher_Guard) | FastAPI security toolkit from a legal-tech hackathon: AES-GCM file encryption, URL checks, IP lookup. |
+| [**Leo Das chatbot**](https://sanjay1712ksk.github.io/Rule-Based-Chatbot-with-UI/) | A rule-based chatbot with far more UI polish than it strictly needs. |
+
 </details>
 
----
+## Organisations
 
-<!-- TECH STACK -->
-### 🛠️ Tech Stack & Accelerators
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Ayan-Crafts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-ayan-dark.svg"><img src="assets/org-ayan-light.svg" width="100%" alt="Ayan Crafts"></picture></a></td>
+    <td width="50%"><a href="https://github.com/MEDBE-PHARMA-AND-HEALTHCARE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-medbe-dark.svg"><img src="assets/org-medbe-light.svg" width="100%" alt="MedBe Pharma & Healthcare"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Intelligent-Systems-Design-Lab-SRM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-isdl-dark.svg"><img src="assets/org-isdl-light.svg" width="100%" alt="Intelligent Systems Design Lab, SRM"></picture></a></td>
+    <td width="50%"><a href="https://github.com/EpicGames"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-epic-dark.svg"><img src="assets/org-epic-light.svg" width="100%" alt="Epic Games"></picture></a></td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-090D16?style=for-the-badge&logo=python&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/C++-090D16?style=for-the-badge&logo=cplusplus&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/Dart-090D16?style=for-the-badge&logo=dart&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/TypeScript-090D16?style=for-the-badge&logo=typescript&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/PyTorch-090D16?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-  <img src="https://img.shields.io/badge/TensorFlow-090D16?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
-  <img src="https://img.shields.io/badge/NVIDIA_CUDA-090D16?style=for-the-badge&logo=nvidia&logoColor=76B900" />
-  <img src="https://img.shields.io/badge/OpenCV-090D16?style=for-the-badge&logo=opencv&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/FFmpeg-090D16?style=for-the-badge&logo=ffmpeg&logoColor=007808" />
-  <img src="https://img.shields.io/badge/Flutter-090D16?style=for-the-badge&logo=flutter&logoColor=02569B" />
-  <img src="https://img.shields.io/badge/FastAPI-090D16?style=for-the-badge&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/React-090D16?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-090D16?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Docker-090D16?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/Ubuntu_Linux-090D16?style=for-the-badge&logo=ubuntu&logoColor=E95420" />
-</div>
+## Tech stack
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Languages: Python, C++, C, Java, Kotlin, TypeScript, JavaScript, Dart, HTML, CSS. AI/ML: PyTorch, TensorFlow, Keras, scikit-learn, NumPy, pandas, OpenCV, Jupyter, Hugging Face, Ollama. Apps: FastAPI, React, Next.js, Vite, Tailwind, Three.js, Flutter, Tauri, Capacitor, Android. Data and DevOps: PostgreSQL, SQLite, Supabase, Firebase, Docker, Linux, Ubuntu, Git, GitHub Actions, Vercel. GPU, simulation, hardware: CUDA, FFmpeg, Unreal Engine, Arduino, ESP32."></picture>
 
-<!-- LATEST MEDIUM ARTICLES (AUTO-UPDATING VIA GITHUB ACTION) -->
-### ✍️ Latest Writing on Medium
+## Writing
+
+I write on Medium when I finish something and want to explain why it was harder than it looked.
+
 <!-- BLOG-POST-LIST:START -->
 - [I Wanted to Upscale My Old Videos. So I Built One Under Ayan Crafts.](https://medium.com/developersglobal/i-wanted-to-upscale-my-old-videos-so-i-built-one-under-ayan-crafts-59e1cb8a089a)
+- [The Discipline of Software Craftsmanship: Introducing Ayan Crafts](https://medium.com/developersglobal/the-discipline-of-software-craftsmanship-introducing-ayan-crafts-54b4729e9411)
+- [DejOS 1.0 — A Remastered Linux System for Retail Environments](https://medium.com/developersglobal/dejos-1-0-a-remastered-linux-system-for-retail-environments-e76fd928df2e)
 <!-- BLOG-POST-LIST:END -->
 
----
+## Activity
 
-<!-- ANALYTICS & CONTRIBUTION SNAKE -->
-### 📊 GitHub Telemetry & Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contribution heatmap, streaks and languages for the last 12 months"></picture>
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sanjay1712KSK&show_icons=true&theme=tokyonight&bg_color=090d16&title_color=00e5ff&icon_color=00e5ff&text_color=c9d1d9&border_color=1f2937&hide_border=false&include_all_commits=true" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjay1712KSK&layout=compact&theme=tokyonight&bg_color=090d16&title_color=00e5ff&text_color=c9d1d9&border_color=1f2937&hide_border=false" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Sanjay1712KSK&theme=tokyonight&background=090d16&stroke=1f2937&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- ANIMATED CONTRIBUTION SNAKE -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjay1712KSK/Sanjay1712KSK/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sanjay1712KSK/Sanjay1712KSK/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Sanjay1712KSK/Sanjay1712KSK/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
-<!-- ANIMATED FOOTER WAVE -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0f2942,100:090d16&height=110&section=footer" width="100%" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt=""></picture>
