@@ -79,7 +79,7 @@ I also run **[Ayan Crafts](https://github.com/Ayan-Crafts)**, a small studio nam
 I write on Medium when I finish something and want to explain why it was harder than it looked.
 
 <!-- BLOG-POST-LIST:START -->
-- [From a Picture in My Head to a Playable Game: Building a High-Octane Parkour Chase in Unreal Engine…](https://blog.developersglobal.got-a.page/from-a-picture-in-my-head-to-a-playable-game-building-a-high-octane-parkour-chase-in-unreal-engine-233f2055e289?source=rss-6a254bf21c0e------2)
+- [From a Picture in My Head to a Playable Game: Building a High-Octane Parkour Chase in Unreal Engine…](https://sanjayksk1712.medium.com/from-a-picture-in-my-head-to-a-playable-game-building-a-high-octane-parkour-chase-in-unreal-engine-233f2055e289?source=rss-6a254bf21c0e------2)
 - [I Wanted to Upscale My Old Videos. So I Built One Under Ayan Crafts..](https://blog.developersglobal.got-a.page/i-wanted-to-upscale-my-old-videos-so-i-built-one-under-ayan-crafts-59e1cb8a089a?source=rss-6a254bf21c0e------2)
 - [The Discipline of Software Craftsmanship: Introducing Ayan Crafts](https://blog.developersglobal.got-a.page/the-discipline-of-software-craftsmanship-introducing-ayan-crafts-54b4729e9411?source=rss-6a254bf21c0e------2)
 - [DejOS 1.0 — A Remastered Linux System for Retail Environments](https://blog.developersglobal.got-a.page/dejos-1-0-a-remastered-linux-system-for-retail-environments-e76fd928df2e?source=rss-6a254bf21c0e------2)
